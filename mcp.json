@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "my-sugar": { "type": "streamable-http", "url": "https://my-sugar.co.il/mcp" },
+    "my-sugar-docs": { "type": "streamable-http", "url": "https://my-sugar.co.il/mcp/docs" }
+  }
+}

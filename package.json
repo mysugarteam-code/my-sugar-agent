@@ -1,0 +1,20 @@
+{
+  "name": "my-sugar-mcp",
+  "version": "1.1.0",
+  "description": "Official My Sugar (my-sugar.co.il) CLI, JavaScript SDK and stdio MCP server for the read-only public API: prices, plans, join steps, guides, FAQ and questions.",
+  "mcpName": "il.co.my-sugar/mcp",
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "my-sugar": "bin/cli.js",
+    "my-sugar-mcp": "bin/mcp.js"
+  },
+  "files": ["index.js", "index.d.ts", "bin/", "skills/", "README.md", "AGENTS.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "homepage": "https://my-sugar.co.il/api",
+  "repository": { "type": "git", "url": "git+https://github.com/mysugarteam-code/my-sugar-agent.git" },
+  "bugs": { "url": "https://my-sugar.co.il/contact" },
+  "keywords": ["my-sugar", "mcp", "model-context-protocol", "cli", "sdk", "api", "agent", "nlweb", "hebrew"],
+  "license": "MIT"
+}

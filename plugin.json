@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "my-sugar",
+  "version": "1.1.0",
+  "description": "My Sugar (my-sugar.co.il) agent plugin: a skill for answering questions about the Israeli sugar dating site and its read-only MCP servers (prices, plans, join steps, guides, FAQ).",
+  "author": { "name": "My Sugar", "url": "https://my-sugar.co.il" },
+  "homepage": "https://my-sugar.co.il/api",
+  "repository": "https://github.com/mysugarteam-code/my-sugar-agent",
+  "license": "MIT",
+  "keywords": ["my-sugar", "dating", "hebrew", "israel", "mcp", "skill"]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "il.co.my-sugar/mcp",
+  "title": "My Sugar: sugar dating in Israel",
+  "description": "Official My Sugar server: live prices, how to join, answers about sugar dating in Israel.",
+  "version": "1.1.0",
+  "websiteUrl": "https://my-sugar.co.il/api",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://my-sugar.co.il/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/mysugarteam-code/my-sugar-agent",
+    "source": "github"
+  }
+}
