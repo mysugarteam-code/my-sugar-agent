@@ -3,7 +3,7 @@
   "name": "il.co.my-sugar/mcp",
   "title": "My Sugar: sugar dating in Israel",
   "description": "Official My Sugar server: live prices, how to join, answers about sugar dating in Israel.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://my-sugar.co.il/api",
   "remotes": [
     {

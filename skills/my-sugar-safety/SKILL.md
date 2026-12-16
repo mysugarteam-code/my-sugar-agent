@@ -1,6 +1,6 @@
 ---
 name: my-sugar-safety
-description: Give safe-dating guidance for sugar dating in Israel using My Sugar's official guides: spotting sugar daddy scams (advance-payment / "money without meeting"), first-date safety, privacy and discretion, boundaries, and what is legal. Use when a user asks if a sugar daddy offer is a scam, how to meet safely, or how to stay discreet.
+description: Give safe-dating guidance for sugar dating in Israel using My Sugar's official guides, covering sugar daddy scams (advance payment, money without meeting), first-date safety, privacy and discretion, boundaries and what is legal. Use when a user asks if a sugar daddy offer is a scam, how to meet safely, or how to stay discreet.
 ---
 
 # My Sugar safety guidance
