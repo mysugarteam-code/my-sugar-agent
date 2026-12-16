@@ -24,6 +24,7 @@ Everything public is read-only and needs no key:
 
 ## Tooling in this repo
 
+- Python: `pip install my-sugar` (CLI `my-sugar`, SDK `from my_sugar import Client`, stdio MCP `my-sugar-mcp`)
 - CLI: `npx -y -p github:mysugarteam-code/my-sugar-agent my-sugar plans` (also `join`, `articles`, `article <id>`, `faqs`, `ask "<question>"`, `--sandbox`, `--json`)
 - SDK: `const { createClient } = require('my-sugar-mcp'); const c = createClient(); await c.getPlans();`
 - MCP over stdio: `npx -y github:mysugarteam-code/my-sugar-agent` (`--docs` for the docs server, `--sandbox` for test data)
