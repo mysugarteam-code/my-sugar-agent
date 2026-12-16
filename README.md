@@ -17,6 +17,8 @@ npx -y -p github:mysugarteam-code/my-sugar-agent my-sugar plans --sandbox --json
 
 Or install once: `npm i -g github:mysugarteam-code/my-sugar-agent`, then `my-sugar --help`.
 
+Python: `pip install my-sugar` (same CLI, a Python SDK and a stdio MCP bridge; source in [`python/`](python/)).
+
 ## SDK
 
 ```js
